@@ -1,0 +1,1 @@
+Note challenges when they arise. 
