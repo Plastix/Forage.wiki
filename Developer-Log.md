@@ -10,8 +10,18 @@ api.doNetworkCall() // Returns observable
    .observeOn(Schedulers.io())
    .subscribeOn(AndroidSchedulers.mainThread());
 ```
+**Solution:**
+I had the names backwards! `observeOn` and `subscribeOn` are very similar 
+```
+api.doNetworkCall()
+   .subscribeOn(Schedulers.newThread())
+   .observeOn(AndroidSchedulers.mainThread());
+```
 
 ### Butterknife view injection
+Getting a NPE from a view that should be injected by Butterknife...
+
+**Solution:**
 I totally missed the documentation for non-activity binding with Butterknife (http://jakewharton.github.io/butterknife/#non-activity). I forgot to pass in a reference to the current fragment object. `ButterKnife.bind(this, view)` vs `ButterKnife.bind(view)`
  
 ## 1/13/16
@@ -19,7 +29,7 @@ I totally missed the documentation for non-activity binding with Butterknife (ht
 ### Use case design
 I started off by implementing my API wrapper and API use case. At first I followed Fernando Cejas' interactor design. However, my API interactor needs a parameter to get nearby caches. I have to rethink my use case architecture. Class inheritance leads to class cohesion which I don't really like.
 
-**Solution**
+**Solution:**
 I decided to get rid of all of the use case inheritance. Each interactor exposes an observable. It is now the presenter's job to subscribe to it how it sees fit. 
 
 ### Presenter dependency injection issues
@@ -28,7 +38,7 @@ For some reason Dagger 2 is not injecting my presenter into the fragment and I g
     Process: io.github.plastix.forage, PID: 24559
     java.lang.NullPointerException: Attempt to invoke virtual method 'void io.github.plastix.forage.ui.cachelist.CacheListPresenter.getStuff()' on a null object reference at io.github.plastix.forage.ui.cachelist.CacheListFragment.onOptionsItemSelected(CacheListFragment.java:72)
 
-**Solution**
+**Solution:**
 Turns out one of the limitations of Dagger 2 is that it cannot inject into a super type of an object. See
 http://stackoverflow.com/questions/29312911/can-i-just-inject-super-class-when-use-dagger2-for-dependency-injection and
 http://stackoverflow.com/questions/29312911/can-i-just-inject-super-class-when-use-dagger2-for-dependency-injection
