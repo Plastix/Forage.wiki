@@ -3,6 +3,14 @@ This is the development log of Forage. I'll be writing about my learning process
 
 ## 1/14/16
 
+### Retrofit & Observables
+I'm getting a `android.os.NetworkOnMainThreadException` when using Retrofit with RxJava even though I am chaining my observables like:
+```
+api.doNetworkCall() // Returns observable
+   .observeOn(Schedulers.io())
+   .subscribeOn(AndroidSchedulers.mainThread());
+```
+
 ### Butterknife view injection
 I totally missed the documentation for non-activity binding with Butterknife (http://jakewharton.github.io/butterknife/#non-activity). I forgot to pass in a reference to the current fragment object. `ButterKnife.bind(this, view)` vs `ButterKnife.bind(view)`
  
