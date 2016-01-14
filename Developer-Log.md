@@ -1,4 +1,10 @@
 This is the development log of Forage. I'll be writing about my learning process in creating my first Android application.
+
+
+## 1/14/16
+
+### Butterknife view injection
+I totally missed the documentation for non-activity binding with Butterknife (http://jakewharton.github.io/butterknife/#non-activity). I forgot to pass in a reference to the current fragment object. `ButterKnife.bind(this, view)` vs `ButterKnife.bind(view)`
  
 ## 1/13/16
 
