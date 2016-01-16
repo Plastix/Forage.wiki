@@ -1,5 +1,8 @@
 This is the development log of Forage. I'll be writing about my learning process in creating my first Android application.
 
+## 1/16/16
+I'm trying to write a Rx wrapper around Google Play Location Services. I'm testing on an android emulator and I can't tell if my code isn't working or the emulator isn't working. Location doesn't seem to be an easy thing to get working with an emulator. 
+
 
 ## 1/14/16
 
