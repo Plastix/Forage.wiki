@@ -1,5 +1,8 @@
 This is the development log of Forage. I'll be writing about my learning process in creating my first Android application.
 
+## 1/17/16
+As much as I love RxJava and their Observable paradigm, Observables are a PITA to debug. I think the issue I ran into was the `observable.toSingle()` implementation. For some reason it requires that the observable emit two pieces of data. Since my Rx wrapper around the Google Play Location API only emitted one location update, I don't think it was nicely converting my observable to a Single. As nice as Single's are for API calls, I think I'm going to stick with Observables.
+
 ## 1/16/16
 I'm trying to write a Rx wrapper around Google Play Location Services. I'm testing on an android emulator and I can't tell if my code isn't working or the emulator isn't working. Location doesn't seem to be an easy thing to get working with an emulator. 
 
