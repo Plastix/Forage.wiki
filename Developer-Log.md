@@ -1,5 +1,9 @@
 This is the development log of Forage. I'll be writing about my learning process in creating my first Android application.
 
+## 1/21/16
+### Android M Runtime Permissions
+Like many of Google's APIs, Runtime permissions on Android M are pretty complicated. Permission dialog flow is almost as bad as the [fragment lolcycle](https://corner.squareup.com/2014/10/advocating-against-android-fragments.html). After much frustration I gave up on creating a "shadow activity" to wrap the permission result in and just use the callback in my activities.
+
 ## 1/17/16
 ### Realm change listeners
 I don't think that anonymous class listeners are working with Realm. There has been some shady issues in the past. See https://github.com/realm/realm-java/issues/1676 and https://github.com/realm/realm-java/issues/1149. 
