@@ -7,6 +7,10 @@ Getting an error that my Realm object isn't loaded when accessing it from my obs
 realm.where(Cache.class).contains("code", cacheCode).findFirstAsync()
                 .<Cache>asObservable()
 ```
+
+**Solution:**
+Turns out this issue is based on my fundamental misunderstanding of findFirstAsync and observables. Since I'm using a rx.Single, Realm emits an unloaded RealmObject to the single. Since the single never emits another item, there is no way to know when the RealmObject is loaded. So I decided to use a non-async call. 
+
 ### Don't forget the Manifest!
 I always have a tendency to forget to register things in my `AndroidManifest.xml`. For example I forgot to give my `CacheDetailActivity` a theme in my manifest.
 
