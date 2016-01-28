@@ -1,5 +1,19 @@
 This is the development log of Forage. I'll be writing about my learning process in creating my first Android application.
 
+## 1/28/16
+### Don't forget the Manifest!
+I always have a tendency to forget to register things in my `AndroidManifest.xml`. For example I forgot to give my `CacheDetailActivity` a theme in my manifest.
+
+```XML
+        <activity android:name=".ui.cachedetail.CacheDetailActivity"
+            android:theme="@style/AppTheme.NoActionBar">
+        </activity>
+```
+vs
+```XML
+        <activity android:name=".ui.cachedetail.CacheDetailActivity"/>
+        <!-- Errors!!! -->
+```
 ## 1/21/16
 ### Android M Runtime Permissions
 Like many of Google's APIs, Runtime permissions on Android M are pretty complicated. Permission dialog flow is almost as bad as the [fragment lolcycle](https://corner.squareup.com/2014/10/advocating-against-android-fragments.html). After much frustration I gave up on creating a "shadow activity" to wrap the permission result in and just use the callback in my activities.
