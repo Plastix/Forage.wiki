@@ -1,6 +1,12 @@
 This is the development log of Forage. I'll be writing about my learning process in creating my first Android application.
 
 ## 1/28/16
+### Async Realm Queries
+Getting an error that my Realm object isn't loaded when accessing it from my observable subscriber. 
+```Java
+realm.where(Cache.class).contains("code", cacheCode).findFirstAsync()
+                .<Cache>asObservable()
+```
 ### Don't forget the Manifest!
 I always have a tendency to forget to register things in my `AndroidManifest.xml`. For example I forgot to give my `CacheDetailActivity` a theme in my manifest.
 
