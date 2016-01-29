@@ -1,5 +1,23 @@
 This is the development log of Forage. I'll be writing about my learning process in creating my first Android application.
 
+## 1/29/16
+## Async Realm Queries Part 2
+
+**Solution 2:**
+The better solution is to filter the observable of loaded objects so it never emits any that are not loaded. 
+```Java
+realm.where(Cache.class).contains("code", cacheCode).findFirstAsync()
+                // Must filter by loaded objects because findFirstAsync returns a "Future"
+                .<Cache>asObservable().filter(new Func1<Cache, Boolean>() {
+                    @Override
+                    public Boolean call(Cache cache) {
+                        return cache.isLoaded();
+                    }
+                })
+                .take(1).toSingle()
+                .observeOn(AndroidSchedulers.mainThread());
+```
+
 ## 1/28/16
 ### Async Realm Queries
 Getting an error that my Realm object isn't loaded when accessing it from my observable subscriber. 
