@@ -1,5 +1,9 @@
 This is the development log of Forage. I'll be writing about my learning process in creating my first Android application.
 
+## 2/1/16
+## Gson Deserialization
+I need some custom serialization for my geocaches so I've opted to switch back to Retrofit's Gson adapters. However, OkApi returns one big json object of caches instead of a json array. I'm having a hard time getting gson to use a custom deserializer.
+
 ## 1/29/16
 ## Async Realm Queries Part 2
 
