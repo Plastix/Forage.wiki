@@ -4,6 +4,9 @@ This is the development log of Forage. I'll be writing about my learning process
 ## Gson Deserialization
 I need some custom serialization for my geocaches so I've opted to switch back to Retrofit's Gson adapters. However, OkApi returns one big json object of caches instead of a json array. I'm having a hard time getting gson to use a custom deserializer.
 
+**Solution:**
+I managed to get it working by having a custom List type adapter. Since Gson needs to deserialize the generic type of the list I have to use some internal Gson APIs in order to delegate the generic type deserialization. 
+
 ## 1/29/16
 ## Async Realm Queries Part 2
 
