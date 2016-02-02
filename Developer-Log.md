@@ -2,7 +2,7 @@ This is the development log of Forage. I'll be writing about my learning process
 
 ## 2/2/16
 ### Activity Memory Leaks
-When I started using MVP I was worried that my presenters would leak my view. However, since I'm exclusively using retained fragments as my views, it doesn't really matter that my presenters have a direct reference to the view since it is retained by the Android system anyway. By using LeakCanary, I found out that it is really easy to leak an activity. 
+When I started using MVP I was worried that my presenters would leak my view. However, since I'm exclusively using retained fragments as my views, it doesn't really matter that my presenters have a direct reference to the view since it is retained by the Android system anyway. By using LeakCanary, I found out that it is really easy to accidentally leak an activity. My `CacheListActivity` was leaking because the `CacheAdapter` in my `CacheListFragment` still had a reference to it. When I set the adapter to null when the view was destroyed it fixed my leak.
 
 ## 2/1/16
 ### Premature optimization is the root of all evil
