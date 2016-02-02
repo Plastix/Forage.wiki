@@ -1,17 +1,21 @@
 This is the development log of Forage. I'll be writing about my learning process in creating my first Android application.
 
+## 2/2/16
+### Activity Memory Leaks
+When I started using MVP I was worried that my presenters would leak my view. However, since I'm exclusively using retained fragments as my views, it doesn't really matter that my presenters have a direct reference to the view since it is retained by the Android system anyway. By using LeakCanary, I found out that it is really easy to leak an activity. 
+
 ## 2/1/16
-## Premature optimization is the root of all evil
+### Premature optimization is the root of all evil
 Looks like I'm dropping some frames on my new Cache detail view.... According to the Android monitor the issue is Expensive measure/layout pass.
 
-## Gson Deserialization
+### Gson Deserialization
 I need some custom serialization for my geocaches so I've opted to switch back to Retrofit's Gson adapters. However, OkApi returns one big json object of caches instead of a json array. I'm having a hard time getting gson to use a custom deserializer.
 
 **Solution:**
 I managed to get it working by having a custom List type adapter. Since Gson needs to deserialize the generic type of the list I have to use some internal Gson APIs in order to delegate the generic type deserialization. 
 
 ## 1/29/16
-## Async Realm Queries Part 2
+### Async Realm Queries Part 2
 
 **Solution 2:**
 The better solution is to filter the observable of loaded objects so it never emits any that are not loaded. 
