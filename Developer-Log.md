@@ -1,5 +1,9 @@
 This is the development log of Forage. I'll be writing about my learning process in creating my first Android application.
 
+## 2/6/16
+### Android XML
+Implementing Android UI is a really painful process. Finding the right XML tags to make your UI exactly how you want it is really hard. 
+
 ## 2/2/16
 ### Activity Memory Leaks
 When I started using MVP I was worried that my presenters would leak my view. However, since I'm exclusively using retained fragments as my views, it doesn't really matter that my presenters have a direct reference to the view since it is retained by the Android system anyway. By using LeakCanary, I found out that it is really easy to accidentally leak an activity. My `CacheListActivity` was leaking because the `CacheAdapter` in my `CacheListFragment` still had a reference to it. When I set the adapter to null when the view was destroyed it fixed my leak.
