@@ -84,6 +84,7 @@ Here is a list of learning resources I used while developing Forage. I owe a lot
 * [Analyzing UI Performance with Systrace](http://developer.android.com/tools/debugging/systrace.html)
 * [Simplify Complex View Hierarchies](https://medium.com/google-developers/simplify-complex-view-hierarchies-5d358618b06f#.ew2jwh770)
 * [Fixing Memory Leaks in Android – OutOfMemoryError](http://riggaroo.co.za/fixing-memory-leaks-in-android-outofmemoryerror/?utm_source=Android+Weekly&utm_campaign=ef86743f54-Android_Weekly_190&utm_medium=email&utm_term=0_4eb677ad19-ef86743f54-33797473)
+* [Detect and Resolve Performance Problems on Android](http://code.tutsplus.com/tutorials/detect-and-resolve-performance-problems-on-android--cms-24058)
 
 
 # Android Books 
@@ -93,6 +94,7 @@ Here is a list of learning resources I used while developing Forage. I owe a lot
 # Misc Android
 * [Advocating Against Android Fragments](https://corner.squareup.com/2014/10/advocating-against-android-fragments.html)
 * [Droidcon NYC 2015 Talks](https://www.youtube.com/playlist?list=PLnVy79PaFHMUqqvwbjyKJZv1N8rzHOCBi)
+* [Advancing Android Development with Kotlin](https://realm.io/news/oredev-jake-wharton-kotlin-advancing-android-dev/)
 
 # General Programming
 * [Better Java](https://github.com/cxxr/better-java)
