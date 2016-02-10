@@ -23,10 +23,16 @@ Here is a list of learning resources I used while developing Forage. I owe a lot
 * [RxJava magic (finally) goes away](https://github.com/konmik/konmik.github.io/wiki/RxJava-magic-(finally)-goes-away)
 * [The Reactive Revolution: RxAndroid and how it finally clicked for me (part 1 of 2)](https://medium.com/@carl.whalley/the-reactive-revolution-rxandroid-and-how-it-finally-clicked-for-me-part-1-of-2-a35122a6091e#.5ts0ctwc3)
 * [The Reactive Revolution: RxAndroid and how it finally clicked for me (part 2 of 2)](https://medium.com/@carl.whalley/the-reactive-revolution-rxandroid-and-how-it-finally-clicked-for-me-part-2-of-2-bafefeac9c33#.jgbnr0ow)
+* [Building Yahnac’s Rx Pipeline
+](http://www.malmstein.com/blog/2015/04/05/yahnacs-rx-pipeline/)
 * [The introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754) (In JavaScript but still helpful)
 
 ### Talks
+* [Functional Reactive Programming with RxJava • Ben Christensen](https://www.youtube.com/watch?v=_t06LRX0DV0)
 * [RxJava for Android Developers](http://johnpetitto.com/rxjava-android-devs/)
+* [Learn you some Rx for the greater good](https://www.youtube.com/watch?v=BujWQSjtplc)
+* [Learning RxJava (for Android) by example](https://www.youtube.com/watch?v=k3D0cWyNno4)
+
 
 
 # Dependency Injection (Dagger 2)
@@ -45,6 +51,7 @@ Here is a list of learning resources I used while developing Forage. I owe a lot
 * https://github.com/JakeWharton/u2020
 * https://github.com/saulmm/Avengers
 * https://github.com/kaushikgopal/RxJava-Android-Samples
+* https://github.com/zsiegel/rx-mvp-android
 
 ### Amazing UI Demos
 * https://github.com/nickbutcher/plaid
