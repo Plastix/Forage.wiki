@@ -27,17 +27,24 @@ Here is a list of learning resources I used while developing Forage. I owe a lot
 ](http://www.malmstein.com/blog/2015/04/05/yahnacs-rx-pipeline/)
 * [The introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754) (In JavaScript but still helpful)
 
-### Talks
+### RxJava Talks
 * [Functional Reactive Programming with RxJava • Ben Christensen](https://www.youtube.com/watch?v=_t06LRX0DV0)
 * [RxJava for Android Developers](http://johnpetitto.com/rxjava-android-devs/)
 * [Learn you some Rx for the greater good](https://www.youtube.com/watch?v=BujWQSjtplc)
 * [Learning RxJava (for Android) by example](https://www.youtube.com/watch?v=k3D0cWyNno4)
 
-
-
 # Dependency Injection (Dagger 2)
+* [Dagger 2 Official Documentation](http://google.github.io/dagger/)
+* [Dependency injection with Dagger 2 - the API](http://frogermcs.github.io/dependency-injection-with-dagger-2-the-api/)
+* [Dependency Injection with Dagger 2](https://www.future-processing.pl/blog/dependency-injection-with-dagger-2/)
+* [Tasting Dagger 2 on Android](http://fernandocejas.com/2015/04/11/tasting-dagger-2-on-android/)
+* [Dagger 2 Dependency Injection for Android Developers](https://medium.com/@methodsignature/dagger-2-dependency-injection-for-android-developers-51d60e7397e6#.rnaa0uolr)
+* [Making a Best Practice App #4 — Dagger 2](https://medium.com/@patrykpoborca/making-a-best-practice-app-4-dagger-2-267ec5f6c89a#.jf8coiel3)
+* [Component Dependency vs Submodules in Dagger 2](http://jellybeanssir.blogspot.com/2015/05/component-dependency-vs-submodules-in.html)
 
-
+### Dagger 2 Talks
+* [DAGGER 2 - A New Type of dependency injection](https://www.youtube.com/watch?v=oK_XtfXPkqw)
+* [The Future of Dependency Injection with Dagger 2](https://www.youtube.com/watch?v=plK0zyRLIP8)
 
 # Open Source Sample Applications
 ### Android Architecture Demos
@@ -52,10 +59,13 @@ Here is a list of learning resources I used while developing Forage. I owe a lot
 * https://github.com/saulmm/Avengers
 * https://github.com/kaushikgopal/RxJava-Android-Samples
 * https://github.com/zsiegel/rx-mvp-android
+* https://github.com/esoxjem/MovieGuide
 
 ### Amazing UI Demos
 * https://github.com/nickbutcher/plaid
+* https://github.com/byoutline/kickmaterial
 * https://github.com/ccrama/Slide
+
 
 
 # Android Books 
