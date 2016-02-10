@@ -1,4 +1,4 @@
-This is the development log of Forage. I'll be writing about my learning process in creating my first Android application.
+This is the development log of Forage. I'll be writing about my learning process in creating my first Android application. Don't expect this to be very high quality writing.
 
 ## 2/6/16
 ### Android XML
