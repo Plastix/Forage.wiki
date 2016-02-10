@@ -70,6 +70,7 @@ Here is a list of learning resources I used while developing Forage. I owe a lot
 * https://github.com/kaushikgopal/RxJava-Android-Samples
 * https://github.com/zsiegel/rx-mvp-android
 * https://github.com/esoxjem/MovieGuide
+* https://github.com/pomopomo/WearPomodoro
 
 ### Android UI Demos
 * https://github.com/nickbutcher/plaid
