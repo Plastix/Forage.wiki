@@ -15,7 +15,7 @@ Here is a list of learning resources I used while developing Forage. I owe a lot
 * [Refactoring Plaid App - A Reactive MVP Approach (Part 1)](http://hannesdorfmann.com/android/plaid-refactored-1/)
 * [Android MVP, Retrofit & Rx](http://appfoundry.be/blog/2015/09/14/mvprx/)
 
-# Functional Reactive Programming (RxJava)
+# Functional Reactive Programming
 * [ReactiveX Official Documentation](http://reactivex.io/)
 * [Grokking RxJava, Part 1: The Basics](http://blog.danlew.net/2014/09/15/grokking-rxjava-part-1/)
 * [Grokking RxJava, Part 3: Reactive with Benefits](http://blog.danlew.net/2014/09/30/grokking-rxjava-part-3/)
@@ -36,7 +36,7 @@ Here is a list of learning resources I used while developing Forage. I owe a lot
 * [Functional Reactive Programming in Java](https://realm.io/news/droidcon-gomez-functional-reactive-programming/?utm_source=Android+Weekly&utm_campaign=553bcbfc02-Android_Weekly_174&utm_medium=email&utm_term=0_4eb677ad19-553bcbfc02-337974733)
 * [Get Reactive](https://speakerdeck.com/passsy/get-reactive?utm_source=Android+Weekly&utm_campaign=8b4ba9e51d-Android_Weekly_177&utm_medium=email&utm_term=0_4eb677ad19-8b4ba9e51d-337974733)
 
-# Dependency Injection (Dagger 2)
+# Dependency Injection
 * [Dagger 2 Official Documentation](http://google.github.io/dagger/)
 * [Dependency injection with Dagger 2 - the API](http://frogermcs.github.io/dependency-injection-with-dagger-2-the-api/)
 * [Dependency Injection with Dagger 2](https://www.future-processing.pl/blog/dependency-injection-with-dagger-2/)
@@ -77,7 +77,6 @@ Here is a list of learning resources I used while developing Forage. I owe a lot
 * https://github.com/ccrama/Slide
 * https://github.com/lgvalle/Material-Animations
 
-
 # Android Performance
 * [Android Performance Patterns - Android Developers Youtube Channel](https://www.youtube.com/playlist?list=PLWz5rJ2EKKc9CBxr3BVjPTPoDPLdPIFCE)
 * [Performance Tuning On Android](http://blog.venmo.com/hf2t3h4x98p5e13z82pl8j66ngcmry/performance-tuning-on-android)
@@ -85,7 +84,6 @@ Here is a list of learning resources I used while developing Forage. I owe a lot
 * [Simplify Complex View Hierarchies](https://medium.com/google-developers/simplify-complex-view-hierarchies-5d358618b06f#.ew2jwh770)
 * [Fixing Memory Leaks in Android – OutOfMemoryError](http://riggaroo.co.za/fixing-memory-leaks-in-android-outofmemoryerror/?utm_source=Android+Weekly&utm_campaign=ef86743f54-Android_Weekly_190&utm_medium=email&utm_term=0_4eb677ad19-ef86743f54-33797473)
 * [Detect and Resolve Performance Problems on Android](http://code.tutsplus.com/tutorials/detect-and-resolve-performance-problems-on-android--cms-24058)
-
 
 # Android Books 
 * [Android Programming: The Big Nerd Ranch Guide](https://www.bignerdranch.com/we-write/android-programming/)
