@@ -1,5 +1,76 @@
 This is the development log of Forage. I'll be writing about my learning process in creating my first Android application. Don't expect this to be very high quality writing.
 
+## 2/11/16
+### Rotation on the Canvas
+Apparenrently Android rotates views counter clockwise? Hence I have to rotate my compass arrow `-degrees`!
+
+
+## 2/10/16
+### Android Compass Sensor
+The Android compass sensor is extremely complicated. I've seen some examples like this one that use the magnetic sensor and accelerometer to calculate the azimuth of the compass. Because these are really low level APIs it is hard to tell what is going on:
+```Java
+
+private int mAzimuth = 0; // degree
+
+private SensorManager mSensorManager = null;
+
+private Sensor mAccelerometer;
+private Sensor mMagnetometer;
+
+boolean haveAccelerometer = false;
+boolean haveMagnetometer = false;
+
+private SensorEventListener mSensorEventListener = new SensorEventListener() {
+	
+	float[] gData = new float[3]; // accelerometer
+	float[] mData = new float[3]; // magnetometer
+	float[] rMat = new float[9];
+	float[] iMat = new float[9];
+	float[] orientation = new float[3];
+	
+	public void onAccuracyChanged( Sensor sensor, int accuracy ) {}
+
+	@Override
+	public void onSensorChanged( SensorEvent event ) {
+		float[] data;
+		switch ( event.sensor.getType() ) {
+			case Sensor.TYPE_ACCELEROMETER:
+				gData = event.values.clone();
+				break;
+			case Sensor.TYPE_MAGNETIC_FIELD:
+				mData = event.values.clone();
+				break;
+			default: return;
+		}
+
+		if ( SensorManager.getRotationMatrix( rMat, iMat, gData, mData ) ) {
+			mAzimuth= (int) ( Math.toDegrees( SensorManager.getOrientation( rMat, orientation )[0] ) + 360 ) % 360;
+		}
+	}
+}
+
+**
+
+@Override
+protected void onCreate( Bundle savedInstanceState ) {
+
+	this.mAccelerometer = this.mSensorManager.getDefaultSensor( Sensor.TYPE_ACCELEROMETER );
+	this.haveAccelerometer = this.mSensorManager.registerListener( mSensorEventListener, this.mAccelerometer, SensorManager.SENSOR_DELAY_GAME );
+
+	this.mMagnetometer = this.mSensorManager.getDefaultSensor( Sensor.TYPE_MAGNETIC_FIELD );
+	this.haveMagnetometer = this.mSensorManager.registerListener( mSensorEventListener, this.mMagnetometer, SensorManager.SENSOR_DELAY_GAME );
+
+	if ( haveAccelerometer && haveMagnetometer ) {
+		// ready to go
+	} else {
+		// unregister and stop
+	}
+
+}
+```
+**Solution:** 
+I've decided to go with the "fused" compass sensor which is a software sensor that pulls from the accelerometer, magnetometer, and gyroscope if available. 
+
 ## 2/6/16
 ### Android XML
 Implementing Android UI is a really painful process. Finding the right XML tags to make your UI exactly how you want it is really hard. 
