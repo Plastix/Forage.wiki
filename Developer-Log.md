@@ -1,5 +1,9 @@
 This is the development log of Forage. I'll be writing about my learning process in creating my first Android application. Don't expect this to be very high quality writing.
 
+## 2/16/16
+### Dagger 2 scopes
+I found out today that I was doing Dagger 2 scopes all wrong... I needed some custom scopes. Going to do a refactor of my dependency injection code this week.
+
 ## 2/14/16
 ### Rotation Animations
 I'm having a hard time getting my compass arrow to animate nicely. It easier wants to "snap to" the angle or it won't animate properly. For some reason when the angle changes from 0 to 360 it likes to animate all the way around the circle instead of taking the short delta.
