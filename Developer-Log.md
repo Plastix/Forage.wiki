@@ -2,7 +2,7 @@ This is the development log of Forage. I'll be writing about my learning process
 
 ## 2/16/16
 ### Dagger 2 scopes
-I found out today that I was doing Dagger 2 scopes all wrong... I needed some custom scopes. Going to do a refactor of my dependency injection code this week.
+I found out today that I was doing Dagger 2 scopes all wrong... You can't just throw `@Singleton` on everything! I needed some custom scopes. Going to do a refactor of my dependency injection code this week.
 
 ## 2/14/16
 ### Rotation Animations
