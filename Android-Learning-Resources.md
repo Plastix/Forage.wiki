@@ -26,6 +26,7 @@ Here is a list of learning resources I used while developing Forage. I owe a lot
 * [The Reactive Revolution: RxAndroid and how it finally clicked for me (part 2 of 2)](https://medium.com/@carl.whalley/the-reactive-revolution-rxandroid-and-how-it-finally-clicked-for-me-part-2-of-2-bafefeac9c33#.jgbnr0ow)
 * [Building Yahnac’s Rx Pipeline
 ](http://www.malmstein.com/blog/2015/04/05/yahnacs-rx-pipeline/)
+* [RxJava - Handling Configuration Changes With Request Observables](http://blog.bradcampbell.nz/rxjava-handling-configuration-changes-with-request-observables/)
 * [The introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754) (In JavaScript but still helpful)
 
 ### RxJava Talks
@@ -44,6 +45,7 @@ Here is a list of learning resources I used while developing Forage. I owe a lot
 * [Dagger 2 Dependency Injection for Android Developers](https://medium.com/@methodsignature/dagger-2-dependency-injection-for-android-developers-51d60e7397e6#.rnaa0uolr)
 * [Making a Best Practice App #4 — Dagger 2](https://medium.com/@patrykpoborca/making-a-best-practice-app-4-dagger-2-267ec5f6c89a#.jf8coiel3)
 * [Component Dependency vs Submodules in Dagger 2](http://jellybeanssir.blogspot.com/2015/05/component-dependency-vs-submodules-in.html)
+* [Dagger 2 and Base Classes — Generics and Presenter injection](https://medium.com/@patrykpoborca/dagger-2-and-base-classes-generics-and-presenter-injection-7d82053080c#.ix3tios71)
 
 ### Dagger 2 Talks
 * [DAGGER 2 - A New Type of dependency injection](https://www.youtube.com/watch?v=oK_XtfXPkqw)
