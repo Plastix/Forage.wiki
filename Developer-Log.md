@@ -1,5 +1,10 @@
 This is the development log of Forage. I'll be writing about my learning process in creating my first Android application. Don't expect this to be very high quality writing.
 
+##
+2/20/16
+### Retaining state with MVP
+What I've learned from the past few days of refactoring is that retained fragments were not a very good decision. They are the "easy way" to solve configuration changes but are costly in the long run. The new MVP system does not retain fragments or presenters. Instead, it retains the observable that is used in the presenter outside of the Activity lifecycle using a Singleton provided by Dagger 2. I thought about retaining the presenter but it is hard to know when that itself needs to be "released". 
+
 ## 2/16/16
 ### Dagger 2 scopes
 I found out today that I was doing Dagger 2 scopes all wrong... You can't just throw `@Singleton` on everything! I needed some custom scopes. Going to do a refactor of my dependency injection code this week.
