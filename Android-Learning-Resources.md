@@ -64,6 +64,8 @@ Here is a list of learning resources I used while developing Forage. I owe a lot
 * https://github.com/pedrovgs/EffectiveAndroidUI
 * https://github.com/JorgeCastilloPrz/EasyMVP
 * https://github.com/antoniolg/androidmvp
+* https://github.com/ppicas/android-clean-architecture-mvp
+* https://github.com/grandstaish/hello-mvp
 * https://github.com/hitherejoe/MVVM_Hacker_News (MVVM not MVP!)
 
 ### Open Source Library Demos (Dagger, Retrofit, Rx, etc..)
