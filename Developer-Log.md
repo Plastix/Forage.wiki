@@ -1,7 +1,7 @@
 This is the development log of Forage. I'll be writing about my learning process in creating my first Android application. Don't expect this to be very high quality writing.
 
-##
-3/31/16
+## 3/31/16
+
 ### Testing on a Samsung S3
 My app crashes on a Samsung s3 with the most cryptic error ever. I'm thinking this is an Android build tools issue?
 ```
@@ -28,8 +28,7 @@ My app crashes on a Samsung s3 with the most cryptic error ever. I'm thinking th
 ### Roboelectric Tests
 I'm having issues running Roboelectric tests because they hang indefinitely. Anything I do does't fix this problem. :cry:  
 
-##
-2/20/16
+## 2/20/16
 ### Retaining state with MVP
 What I've learned from the past few days of refactoring is that retained fragments were not a very good decision. They are the "easy way" to solve configuration changes but are costly in the long run. The new MVP system does not retain fragments or presenters. Instead, it retains the observable that is used in the presenter outside of the Activity lifecycle using a Singleton provided by Dagger 2. I thought about retaining the presenter but it is hard to know when that itself needs to be "released". 
 
