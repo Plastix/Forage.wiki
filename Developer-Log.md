@@ -1,6 +1,34 @@
 This is the development log of Forage. I'll be writing about my learning process in creating my first Android application. Don't expect this to be very high quality writing.
 
 ##
+3/31/16
+### Testing on a Samsung S3
+My app crashes on a Samsung s3 with the most cryptic error ever. I'm thinking this is an Android build tools issue?
+```
+03-31 16:03:01.473 6519-6519/io.github.plastix.forage E/AndroidRuntime: FATAL EXCEPTION: main
+                                                                        Process: io.github.plastix.forage, PID: 6519
+                                                                        java.lang.VerifyError: io/github/plastix/forage/ui/cachelist/CacheListActivity$AjcClosure1
+                                                                            at io.github.plastix.forage.ui.cachelist.CacheListActivity.onCreate(CacheListActivity.java:46)
+                                                                            at android.app.Activity.performCreate(Activity.java:5451)
+                                                                            at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1093)
+                                                                            at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:2298)
+                                                                            at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:2392)
+                                                                            at android.app.ActivityThread.access$900(ActivityThread.java:169)
+                                                                            at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1280)
+                                                                            at android.os.Handler.dispatchMessage(Handler.java:102)
+                                                                            at android.os.Looper.loop(Looper.java:146)
+                                                                            at android.app.ActivityThread.main(ActivityThread.java:5487)
+                                                                            at java.lang.reflect.Method.invokeNative(Native Method)
+                                                                            at java.lang.reflect.Method.invoke(Method.java:515)
+                                                                            at com.android.internal.os.ZygoteInit$MethodAndArgsCaller.run(ZygoteInit.java:1283)
+                                                                            at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1099)
+                                                                            at dalvik.system.NativeStart.main(Native Method)
+```
+
+### Roboelectric Tests
+I'm having issues running Roboelectric tests because they hang indefinitely. Anything I do does't fix this problem. :cry:  
+
+##
 2/20/16
 ### Retaining state with MVP
 What I've learned from the past few days of refactoring is that retained fragments were not a very good decision. They are the "easy way" to solve configuration changes but are costly in the long run. The new MVP system does not retain fragments or presenters. Instead, it retains the observable that is used in the presenter outside of the Activity lifecycle using a Singleton provided by Dagger 2. I thought about retaining the presenter but it is hard to know when that itself needs to be "released". 
