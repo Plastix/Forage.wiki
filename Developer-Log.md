@@ -1,5 +1,9 @@
 This is the development log of Forage. I'll be writing about my learning process in creating my first Android application. Don't expect this to be very high quality writing.
 
+## 4/2/16
+### Backpressure in RxJava
+I learned that the lag on the compass screen was due to RxJava backpressure issues. This meant that my observables were emitting data faster than the subscriber could handle it (In this case faster than the view could animate and move the compass). I solved this issue by utilizing some of RxJava's backpressure operators (`Observable.sample()`) to "throttle" the data being emitted from my observable. Now the compass screen works well even on a 4 year old device such as the Samsung S3! 
+
 ## 3/31/16
 
 ### Testing on a Samsung S3
