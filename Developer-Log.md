@@ -1,5 +1,9 @@
 This is the development log of Forage. I'll be writing about my learning process in creating my first Android application. Don't expect this to be very high quality writing.
 
+## 4/25/16
+### Custom Instrumentation Runner
+I'm having issues setting the path for a custom instrumentation runner on Android. 
+
 ## 4/18/16
 ### MockWebServer Problems
 Turns out mocking a webserver is a little harder than expected. I need to reconfigure my Retrofit service's base URL to point to a mocked webserver URL. This has to be done with an OkHttp Interceptor (https://github.com/square/okhttp/wiki/Interceptors). However, I'm currently having issues getting my network service to connect to the mockwebserver correctly. 
