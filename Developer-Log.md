@@ -1,5 +1,9 @@
 This is the development log of Forage. I'll be writing about my learning process in creating my first Android application. Don't expect this to be very high quality writing.
 
+## 4/28/16
+### Mocking GoogleApiClient Location
+I'm having trouble mocking locations for my functional tests through GoogleApiClient. I keep getting security warnings although I have granted mock location permissions.
+
 ## 4/25/16
 ### Custom Instrumentation Runner
 I'm having issues setting the path for a custom instrumentation runner on Android. 
