@@ -1,5 +1,9 @@
 This is the development log of Forage. I'll be writing about my learning process in creating my first Android application. Don't expect this to be very high quality writing.
 
+## 5/1/16
+### Circle CI
+CircleCI is a continuous integration build service. I've been trying to set up my Android project on it however I cannot get my build passing.
+
 ## 4/28/16
 ### Mocking GoogleApiClient Location
 I'm having trouble mocking locations for my functional tests through GoogleApiClient. I keep getting security warnings although I have granted mock location permissions.
