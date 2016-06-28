@@ -1,4 +1,4 @@
-Here is a list of learning resources I used while developing Forage. I owe a lot to the /r/androiddev subreddit because introduced me to clean architectures (MVP) and modern Android frameworks such as Retrofit and RxJava.
+Here is a list of learning resources that I used while developing Forage. I owe a lot to the /r/androiddev subreddit because it introduced me to clean architectures (MVP) and modern Android frameworks such as Retrofit and RxJava.
 
 # General Android Reference
 * [Google’s Android Developer Reference](http://developer.android.com/develop/index.html)
