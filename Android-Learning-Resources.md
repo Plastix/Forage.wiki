@@ -8,6 +8,11 @@ Here is a list of learning resources that I used while developing Forage. I owe 
 * [Ribot’s Android Guidelines](https://github.com/ribot/android-guidelines)
 * [Android Developer Subreddit](https://www.reddit.com/r/androiddev)
 
+### Podcasts
+* [Fragmented Podcast](http://fragmentedpodcast.com/)
+* [The Context](https://github.com/artem-zinnatullin/TheContext-Podcast)
+
+
 # MVP Architecture 
 * [Architecting Android…The clean way?](http://fernandocejas.com/2014/09/03/architecting-android-the-clean-way/)
 * [Architecting Android…The evolution](http://fernandocejas.com/2015/07/18/architecting-android-the-evolution/)
