@@ -2,6 +2,7 @@ Here is a list of learning resources that I used while developing Forage. I owe 
 
 # General Android Reference
 * [Google’s Android Developer Reference](http://developer.android.com/develop/index.html)
+* [Google's Android Codelabs](https://codelabs.developers.google.com/?cat=Android)
 * [Codepath Android Guides](http://guides.codepath.com/android)
 * [Futrice’s Best Practices for Android](https://github.com/futurice/android-best-practices)
 * [Ribot’s Android Guidelines](https://github.com/ribot/android-guidelines)
