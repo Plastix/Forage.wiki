@@ -8,11 +8,31 @@ Here is a list of learning resources that I used while developing Forage. I owe 
 * [Ribot’s Android Guidelines](https://github.com/ribot/android-guidelines)
 * [Android Developer Subreddit](https://www.reddit.com/r/androiddev)
 
+### Awesome Blogs
+* [Google Developer's on Medium](https://medium.com/google-developers)
+* [Jake Wharton's Blog](http://jakewharton.com/blog/)
+* [Jesse Wilson's Blog](https://publicobject.com/)
+* [Fernando Cejas's Blog](http://fernandocejas.com/)
+* [Artem Zinnatullin's Blog](https://artemzin.com/blog/)
+* [Hannes Dorfman's Blog](http://hannesdorfmann.com/)
+* [Konstantin Mikheev's Blog](https://github.com/konmik/konmik.github.io/wiki)
+* [Ribot Labs](https://labs.ribot.co.uk/)
+* [Novoda Labs](https://www.novoda.com/blog/)
+* [Dan Lew's Blog](http://blog.danlew.net/)
+* [Antonio Levia's Blog](http://antonioleiva.com/)
+* [Chris Bane's Blog](http://chris.banes.me/)
+* [Daniele Altomare's Blog](http://www.fasteque.com/)
+* [Luis G. Valle's Blog](http://lgvalle.xyz/)
+* [Rebecca Franks' Blog](https://riggaroo.co.za/)
+* [Michael Evan's Blog](http://michaelevans.org/)
+* [Saúl Molinero's Blog](http://saulmm.github.io/)
+
 ### Podcasts
 * [Fragmented Podcast](http://fragmentedpodcast.com/)
 * [The Context](https://github.com/artem-zinnatullin/TheContext-Podcast)
 
 
+# Specific Topics
 # MVP Architecture 
 * [Architecting Android…The clean way?](http://fernandocejas.com/2014/09/03/architecting-android-the-clean-way/)
 * [Architecting Android…The evolution](http://fernandocejas.com/2015/07/18/architecting-android-the-evolution/)
