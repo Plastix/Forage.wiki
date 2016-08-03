@@ -56,6 +56,7 @@ Here is a list of learning resources that I used while developing Forage. I owe 
 ### Dagger 2 Talks
 * [DAGGER 2 - A New Type of dependency injection](https://www.youtube.com/watch?v=oK_XtfXPkqw)
 * [The Future of Dependency Injection with Dagger 2](https://www.youtube.com/watch?v=plK0zyRLIP8)
+* [MCE^3 - Gregory Kick - Dagger 2 (2016)](https://www.youtube.com/watch?v=iwjXqRlEevg)
 
 # Android UI
 * [Exploring the new Android Design Support Library](https://medium.com/ribot-labs/exploring-the-new-android-design-support-library-b7cda56d2c32#.8eqqvdxyv)
